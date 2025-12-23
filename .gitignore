@@ -1,0 +1,10 @@
+# Sensitive files (nếu không encrypt)
+*-secret.yml
+*-local.yml
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
